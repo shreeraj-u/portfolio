@@ -1,0 +1,32 @@
+// Fill in location with the place you want shown. Leave it empty to hide the caption.
+// Keep each filename as it appears in this folder.
+const photoFolder = new URL("./", document.currentScript.src);
+const photos = [
+  { file: "WhatsApp Image 2026-11-12 at 17.09.21.jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.22.jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.22 (1).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.22 (2).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.22 (3).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23.jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (1).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (2).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (3).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (4).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (5).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (6).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (7).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (8).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (9).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (10).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (11).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (12).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (13).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (14).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.09.23 (15).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.11.29.jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.11.29 (1).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.11.29 (2).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.11.29 (3).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.11.29 (4).jpeg", location: "" },
+  { file: "WhatsApp Image 2026-11-12 at 17.11.29 (5).jpeg", location: "" },
+];

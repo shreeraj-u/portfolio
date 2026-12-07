@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photography | Shreeraj Uppalapati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="photos.js" defer></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#gallery">Skip to gallery</a>
+  <div class="gallery-page">
+    <main id="gallery">
+      <a class="gallery-back" href="../index.html">Back</a>
+      <h1>Photography</h1>
+      <div class="gallery-grid"></div>
+      <noscript>Enable JavaScript to view the photo gallery.</noscript>
+    </main>
+    <footer>
+      <a href="mailto:shreeraj.uppalapa@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/shreeraj-uppalapati-48690722a">LinkedIn</a>
+      <a href="https://github.com/shreeraj-u">GitHub</a>
+    </footer>
+  </div>
+  <dialog class="photo-viewer" aria-label="Photo viewer">
+    <form class="viewer-close" method="dialog">
+      <button autofocus aria-label="Close photo">×</button>
+    </form>
+    <figure>
+      <img id="full-photo" alt="">
+      <figcaption id="full-caption"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>
